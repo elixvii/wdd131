@@ -1,0 +1,134 @@
+/* GLOBAL CSS VARIABLES */
+
+:root {
+    --primary-color: #644536;
+    --secondary-color: #252329;
+    --background-color: #ccbbab;
+    --card-color: #FFFFFF;
+    --border-color: #E8DCE1;
+    --font-heading: "Playfair Display", serif;
+    --font-body: "Montserrat", sans-serif;
+    --font-content: "Figtree", sans-serif;
+}
+
+/* BASIC LAYOUT */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: var(--font-body);
+    background-color: var(--background-color);
+    color: var(--secondary-color);
+}
+
+/* HEADER */
+
+header {
+    background-color: var(--primary-color);
+    color: #f9f8f8;
+    text-align: center;
+    padding: 1.5rem;
+    font-weight: 700;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0;
+
+}
+
+/* MAIN CONTENT */
+
+main {
+    margin: 0 auto;
+    width: 100%;
+}
+/* FORM */
+
+.wf1 {
+    max-width: 650px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+legend,
+.wf1>fieldset>label {
+    font-weight: 700;
+}
+
+fieldset {
+    border: none;
+    padding: 1rem 0;
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin: 0.7rem 0;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    display: block;
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-family: var(--font-content);
+    font-size: 1rem;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    opacity: 0.85;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+footer {
+    background: var(--primary-color);
+    color: #ffffff;
+    padding: 1.5rem 1rem;
+    min-height: 100px;
+    text-align: center;
+    font-family: var(--font-content);
+}
+
+footer p {
+    margin: 0.5rem 0;
+    font-size: 1.5rem;
+}
+
+#lastModified {
+    font-size: 1.5rem;
+}
