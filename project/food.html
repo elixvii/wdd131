@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Discover Japan | Food</title>
+    <link rel="icon" href="images/logo.png">
+    <meta name="description"
+        content="This is a my final website project for WDD 131. It is a website about Japan, its food, and travel destinations.">
+    <meta name="author" content="Eliana Jose Baldo Ugas">
+    <link rel="stylesheet" href="/styles/project.css">
+    <link rel="stylesheet" href="/styles/project-large.css">
+    <script defer src="/scripts/project.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="logo discover japan" width="100" height="100">
+
+        <h1 class="title">Discover Japan</h1>
+        <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="navigation">
+            ☰
+        </button>
+
+        <nav id="navigation">
+            <ul class="navlists">
+                <li><a href="index.html" title="Home">Home</a></li>
+                <li><a href="destinations.html" title="Destinations">Destinations</a></li>
+                <li><a href="food.html" title="Food" aria-current="page">Food</a></li>
+                <li><a href="travel.html" title="Travel">Travel</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <!-- section -->
+        <div class="hero">
+            <img src="images/food.jpg" alt="Japanese gyoza" fetchpriority="high" width="1000" height="600">
+        </div>
+
+        <!-- section -->
+        <section class="welcome">
+            <h2>Food</h2>
+            <p>From the bustling streets of Tokyo to the quaint villages around Mount Fuji, Japanese cuisine will captivate you at
+            every turn. It's a culture that prepares food with a meticulous attention to detail, turning even the simplest dishes
+            into a work of art and a sensory journey through flavors and textures.</p>
+        </section>
+
+        <div class="food-list">
+
+            <article class="food-card">
+                <img src="images/sushi.jpg" alt="Fresh sushi close-up" loading="lazy">
+
+                <div class="food-info">
+                    <h2>Sushi</h2>
+                    <p>Sushi is the most obvious Japanese food. It's not only one of the most famous foods to try in Japan, it's one of the most loved dishes around the world. It
+                    originated in China in the second century AD as a method of preserving the fish in fermented rice, which was discarded.
+                    By the 7th century, it had made its way to Japan, where the locals began to eat the rice with the fish. Over time, it
+                    developed into the dish we know and love today, which combines a base of vinegary rice with a mixture of fresh fish,
+                    vegetables, and nori (seaweed).
+                    </p>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <img src="images/ramen.jpg" alt="Steaming bowl of ramen" loading="lazy">
+
+                <div class="food-info">
+                    <h2>Ramen</h2>
+                    <p>This noodle soup originated from Chinese noodle dishes and was introduced to Japan in the late 19th century. It's now
+                    known and loved around the world for its rich flavors and comforting qualities. Ramen consists of Chinese-style wheat
+                    noodles served in a meat or fish-based broth, often flavored with soy sauce or miso. It's traditionally topped with
+                    chashu (sliced pork), nori, menma (bamboo shoots), and scallions. However, it's highly customizable and varies across
+                    Japan.</p>
+                </div>
+            </article>
+
+            <article class="food-card">
+                <img src="images/onigiri.jpg" alt="Plate of onigiri" loading="lazy">
+                <div class="food-info">
+                    <h2>Onigiri</h2>
+                    <p>There are references to these rice balls in Japanese literature as early as the Heian period, when they were a popular
+                    food with travelers and soldiers. Onigiri is typically filled with ingredients such as umeboshi (pickled plum), salmon,
+                    and kombu (seaweed). Modern fillings also include tuna and mayonnaise or grilled chicken. After being filled, they are
+                    molded into triangles or cylinders and wrapped in seaweed to add crispiness.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentYear"></span>🪴Eliana Jose Baldo Ugas🪴 Spain
+        </p>
+
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>

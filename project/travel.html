@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Discover Japan | Travel</title>
+    <link rel="icon" href="images/logo.png">
+    <meta name="description"
+        content="This is a my final website project for WDD 131. It is a website about Japan, its food, and travel destinations.">
+    <meta name="author" content="Eliana Jose Baldo Ugas">
+    <link rel="stylesheet" href="/styles/project.css">
+    <link rel="stylesheet" href="/styles/project-large.css">
+    <script defer src="/scripts/project.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="logo discover japan" width="100" height="100">
+
+        <h1 class="title">Discover Japan</h1>
+        <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="navigation">
+            ☰
+        </button>
+
+        <nav id="navigation">
+            <ul class="navlists">
+                <li><a href="index.html" title="Home">Home</a></li>
+                <li><a href="destinations.html" title="Destinations">Destinations</a></li>
+                <li><a href="food.html" title="Food">Food</a></li>
+                <li><a href="travel.html" title="Travel" aria-current="page">Travel</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <!-- section -->
+        <div class="hero">
+            <img src="images/mount.jpg" alt="Mount Fuji" fetchpriority="high" width="1000" height="600">
+        </div>
+
+        <!-- section -->
+        <section class="welcome">
+            <h2>Travel Tips</h2>
+            <p>To fully enjoy the unique culture of Japan, it helps to know a few things before you go, like how to
+                greet locals
+                respectfully, why you shouldn't eat on the go, and how to navigate Japan's modern and punctual train
+                system. This is
+                what to know before visiting Japan for the first time to make your trip a breeze.</p>
+        </section>
+
+        <div class="travel-layout">
+
+            <!-- MAIN ARTICLE -->
+            <div class="travel-article">
+
+                <section class="tip-section" id="cash">
+                    <h3>1. Cash is King</h3>
+                    <img src="images/cash.jpg" alt="Store with a cash-only notice" loading="lazy">
+                    <p>
+                        While Japan is an incredibly modern country, many places still prefer cash,
+                        especially for small payments. While credit cards are becoming more common
+                        in major cities, like Tokyo and Osaka, you shouldn't count on them being
+                        accepted in smaller towns or rural areas.
+
+                        The official currency of Japan is the Japanese yen (JPY), symbolized by ¥.
+                        ATMs are available in convenience stores like 7-Eleven or FamilyMart,
+                        which are open 24/7 and accept international cards.
+                    </p>
+                </section>
+
+                <section class="tip-section" id="shoes">
+                    <h3>2. Remove Your Shoes</h3>
+                    <img src="images/shoes.jpg" alt="People removing their shoes" loading="lazy">
+                    <p>
+                        Comfortable walking shoes are a must for any visit to Japan. Since you'll
+                        also likely have to take your shoes off frequently when entering religious
+                        sites, ryokan (traditional inns), tatami rooms, and some restaurants,
+                        you'll thank yourself later if you pack shoes that are easy to slip on
+                        and off.
+                    </p>
+                </section>
+
+                <section class="tip-section" id="phrases">
+                    <h3>3. Learn Some Basic Japanese Phrases</h3>
+                    <img src="images/kanji.jpg" alt="Japanese kanji characters" loading="lazy">
+                    <p>
+                        Knowing a few basic Japanese phrases can go a long way in making your
+                        visit more enjoyable and respectful. Some useful phrases include:
+                    </p>
+                    <ul>
+                        <li><strong>Arigatou gozaimasu</strong> (ありがとうございます) - Thank you very much</li>
+                        <li><strong>Gomennasai</strong> (ごめんなさい) - Sorry</li>
+                        <li><strong>Sumimasen</strong> (すみません) - Excuse me / Pardon me</li>
+                        <li><strong>Oishii</strong> (おいしい) - Delicious</li>
+                    </ul>
+                </section>
+
+                <section class="tip-section" id="communication">
+                    <h3>4. Use an eSIM or Buy a SIM Card</h3>
+                    <img src="images/esim.jpg" alt="People using their phones at a station" loading="lazy">
+                    <p>
+                        Smartphones with navigation apps are very useful when exploring Japan.
+                        These apps tend to use a lot of data, so make sure your phone has enough
+                        data when you arrive. Having mobile internet will make it easier to
+                        navigate streets, use public transportation, and find places to visit.
+                    </p>
+                </section>
+
+                <section class="trip-planner">
+                    <h2>Plan Your Japan Trip</h2>
+                    <p>Use this simple checklist to prepare for your visit.</p>
+
+                    <h3>Travel preparation checklist</h3>
+                    <ul id="checklist"></ul>
+
+                    <h3>Tell us about your trip</h3>
+                    <form id="trip-form">
+                        <label for="traveler-name">Your name:</label>
+                        <input type="text" id="traveler-name" name="travelerName" required>
+
+                        <label for="destination">Where would you like to visit?</label>
+                        <select id="destination" name="destination" required>
+                            <option value="">Select a destination</option>
+                            <option value="Tokyo">Tokyo</option>
+                            <option value="Kyoto">Kyoto</option>
+                            <option value="Osaka">Osaka</option>
+                            <option value="Nagoya">Nagoya</option>
+                        </select>
+
+                        <label for="travel-month">When are you planning to travel?</label>
+                        <input type="month" id="travel-month" name="travelMonth" required>
+
+                        <button type="submit">Save My Trip</button>
+                    </form>
+
+                    <p id="trip-message" aria-live="polite"></p>
+                </section>
+            </div>
+
+            <!-- SIDEBAR -->
+            <aside class="travel-sidebar">
+
+                <details class="article-menu">
+                    <summary>In this article</summary>
+
+                    <ul>
+                        <li><a href="#cash">Cash is King</a></li>
+                        <li><a href="#shoes">Remove Your Shoes</a></li>
+                        <li><a href="#phrases">Japanese Phrases</a></li>
+                        <li><a href="#communication">Use an eSIM or Buy a SIM Card</a></li>
+                    </ul>
+                </details>
+
+                <h3>Explore More of Japan</h3>
+
+                <a class="related-link"
+                    href="https://www.getyourguide.com/en-gb/explorer/japan-ttd169034/amazing-cities-to-visit-in-japan/?campaign_id=23100851648&adgroup_id=&target_id=&loc_physical_ms=9198451&match_type=&ad_id=&keyword=&ad_position=&feed_item_id=&placement=&device=c&assetgroup_id=6657309242&synthetic_keyword=&network=x&partner_id=CD951&gad_source=1&gad_campaignid=23817042858&gbraid=0AAAAADmzJCPlJbmtIJHLxYQ5hYKoPxtOI&gclid=Cj0KCQiA5snYBhDCARIsAAfbTj70WkluzKEoinpOJNA1Ts32xFg9RlH7bE1seiUfjWZT5wf5h9sJjcgaAoDhEALw_wcB">
+                    <img src="images/kyoto.jpg" alt="Traditional streets in Kyoto" loading="lazy">
+                    <span>Discover Japan's best cities to visit</span>
+                </a>
+
+                <a class="related-link"
+                    href="https://www.getyourguide.com/en-au/explorer/japan-ttd169034/food-in-japan/?campaign_id=23100851648&adgroup_id=&target_id=&loc_physical_ms=9198451&match_type=&ad_id=&keyword=&ad_position=&feed_item_id=&placement=&device=c&assetgroup_id=6657309242&synthetic_keyword=&network=x&partner_id=CD951&gad_source=1&gad_campaignid=23817042858&gbraid=0AAAAADmzJCPlJbmtIJHLxYQ5hYKoPxtOI&gclid=Cj0KCQiA5snYBhDCARIsAAfbTj6dVd0SNfTsjJSudioDPTxqLDKDy1naksgQQmPj3qJKYyp4jas3gGUaAon_EALw_wcB">
+                    <img src="images/cuisine.jpg" alt="Japanese cuisine" loading="lazy">
+                    <span>Explore more Japanese food</span>
+                </a>
+
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentYear"></span>🪴Eliana Jose Baldo Ugas🪴 Spain
+        </p>
+
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>

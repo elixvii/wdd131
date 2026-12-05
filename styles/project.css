@@ -1,0 +1,519 @@
+:root {
+    --ivory: #F7F3E8;
+    --red: #C74634;
+    --charcoal: #242424;
+    --sage: #687B62;
+    --white: #FFFFFF;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Sans", sans-serif;
+    background-color: var(--ivory);
+    color: var(--charcoal);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Noto Serif JP", serif;
+}
+
+/* HEADER */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 1.0rem;
+    background-color: transparent;
+    color: var(--charcoal);
+}
+
+header img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 50%;
+    background-color: var(--ivory);
+    padding: 0.3rem;
+}
+
+/* HERO SECTION */
+
+.hero {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: 65svh;
+    min-height: 400px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* WELCOME SECTION */
+
+.welcome,
+.features {
+    text-align: center;
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem 1.5rem;
+    width: 100%;
+
+}
+
+.welcome h2 {
+    font-family: "Noto Serif JP", serif;
+    font-size: 2.2rem;
+    color: var(--red);
+    border: none;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.welcome p {
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+#fact-button {
+    background-color: var(--red);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#fact-button:hover,
+#fact-button:focus {
+    background-color: var(--sage);
+}
+
+/* FEATURE CARDS */
+
+.features {
+    max-width: 1200px;
+    margin: 2rem auto 4rem;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.feature-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.feature-card a {
+    display: block;
+    color: var(--charcoal);
+    text-decoration: none;
+    padding-bottom: 1.5rem;
+}
+
+.feature-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.feature-card h2 {
+    color: var(--red);
+    font-family: "Noto Serif JP", serif;
+    margin: 1rem;
+    border: none;
+}
+
+.feature-card p {
+    padding: 0 1rem;
+}
+
+.feature-card:hover,
+.feature-card:focus-within {
+    transform: translateY(-5px);
+}
+
+.feature-card a:hover h2,
+.feature-card a:focus h2 {
+    color: var(--sage);
+}
+
+/* DESTINATION CARDS */
+
+.destinations {
+    max-width: 1200px;
+    margin: 2rem auto 4rem;
+    padding: 0 1.5rem;
+}
+
+.destination-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.destination-image {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.destination-info {
+    padding: 1.5rem;
+}
+
+.destination-info h2 {
+    color: var(--red);
+    font-family: "Noto Serif JP", serif;
+    margin-bottom: 1rem;
+    border: none;
+}
+
+.destination-info p {
+    line-height: 1.8;
+}
+
+/* FOOD CARDS */
+
+.food-list {
+    max-width: 1200px;
+    margin: 2rem auto 4rem;
+    padding: 0 1.5rem;
+}
+
+.food-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.food-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 1.5rem;
+}
+
+.food-info h2 {
+    color: var(--red);
+    font-family: "Noto Serif JP", serif;
+    margin-bottom: 1rem;
+    border: none;
+}
+
+.food-info p {
+    line-height: 1.8;
+}
+
+/* TRAVEL CARDS */
+
+.travel-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.travel-article h2 {
+    color: var(--red);
+    font-family: "Noto Serif JP", serif;
+    font-size: 2rem;
+    border: none;
+    margin-bottom: 1.5rem;
+}
+
+.travel-article p {
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.travel-intro {
+    font-size: 1.1rem;
+}
+
+.tip-section {
+    margin: 2.5rem 0;
+    padding: 0;
+    background: none;
+}
+
+.tip-section h3 {
+    color: var(--charcoal);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.tip-section img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1.2rem;
+}
+
+.tip-section ul {
+    padding-left: 1.5rem;
+    line-height: 2;
+}
+
+/* PLANNER */
+
+.trip-planner {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 1.5rem;
+    background-color: var(--white);
+    border-radius: 8px;
+}
+
+.trip-planner h2,
+.trip-planner h3 {
+    color: var(--red);
+    border: none;
+    margin-bottom: 1rem;
+}
+
+#checklist {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+#checklist li {
+    padding: 0.6rem 0;
+}
+
+#checklist input {
+    margin-right: 0.5rem;
+}
+
+#trip-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+#trip-form input,
+#trip-form select {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font: inherit;
+}
+
+#trip-form button {
+    background-color: var(--red);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font: inherit;
+    cursor: pointer;
+}
+
+#trip-form button:hover,
+#trip-form button:focus {
+    background-color: var(--sage);
+}
+
+#trip-message {
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+/* TRAVEL SIDEBAR */
+
+.travel-sidebar {
+    width: 100%;
+}
+
+.article-menu {
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+.article-menu summary {
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.article-menu ul {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.article-menu li {
+    padding: 0.6rem 0;
+    border-top: 1px solid #dddddd;
+}
+
+.article-menu a {
+    color: var(--charcoal);
+    text-decoration: none;
+}
+
+.article-menu a:hover,
+.article-menu a:focus {
+    color: var(--red);
+}
+
+.travel-sidebar h3 {
+    font-family: "Noto Serif JP", serif;
+    color: var(--sage);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.related-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+    color: var(--sage);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.related-link img {
+    width: 110px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.related-link:hover,
+.related-link:focus {
+    color: var(--red);
+}
+
+/* HAMBURGER MENU */
+
+#menu {
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* NAVS */
+.title {
+    color: var(--charcoal);
+    font-family: "Noto Serif JP", serif;
+    font-size: 1.3rem;
+    margin-right: auto;
+}
+
+#menu {
+    color: var(--charcoal);
+    display: block;
+}
+
+nav {
+    display: none;
+    width: 100%;
+}
+
+nav.open {
+    display: block;
+}
+
+.navlists {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 0.5rem;
+    flex-direction: column;
+    list-style: none;
+    background-color: rgba(247, 243, 232, 0.85);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.navlists a {
+    color: var(--charcoal);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navlists a:hover,
+.navlists a:focus {
+    color: var(--red);
+}
+
+.navlists li {
+    padding: 0.3rem;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: var(--charcoal);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer a {
+    color: var(--white);
+}
+
+footer a:hover {
+    color: var(--red);
+}

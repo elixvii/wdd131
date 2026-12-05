@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Discover Japan | Home</title>
+    <link rel="icon" href="images/logo.png">
+    <meta name="description" content="This is a my final website project for WDD 131. It is a website about Japan, its food, and travel destinations.">
+    <meta name="author" content="Eliana Jose Baldo Ugas">
+    <link rel="stylesheet" href="/styles/project.css">
+    <link rel="stylesheet" href="/styles/project-large.css">
+    <script defer src="/scripts/project.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="logo discover japan" width="100" height="100">
+
+        <h1 class="title">Discover Japan</h1>
+        <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">
+        ☰
+        </button>
+
+        <nav id="navigation">
+            <ul class="navlists">
+                <li><a href="index.html" title="Home" aria-current="page">Home</a></li>
+                <li><a href="destinations.html" title="Destinations">Destinations</a></li>
+                <li><a href="food.html" title="Food">Food</a></li>
+                <li><a href="travel.html" title="Travel">Travel</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <!-- section -->
+         <div class="hero">
+            <img src="images/kiyomizu.jpg" alt="Kiyomizu-dera Temple" fetchpriority="high" width="1000" height="600">
+         </div>
+        
+        <!-- section -->
+        <section class="welcome">
+            <h2>Welcome to Discover Japan</h2>
+            <p>Discover Japan through our comprehensive guide to the Land of the Rising Sun. 
+            We'll guide you to hidden gems still relatively unknown to foreigners, where you can catch a glimpse of Japanese life
+            and enjoy exclusive experiences.</p>
+
+            <button id="fact-button" type="button">Discover a Japan Fun Fact</button>
+
+            <p id="fact-display" aria-live="polite"></p>
+
+        </section>
+
+        <div     class="features">
+        
+            <article class="feature-card">
+                <a href="destinations.html">
+                    <img src="images/shibuya.jpg" alt="Shibuya Crossing in Tokyo" loading="lazy">
+                    <h2>Destinations</h2>
+                    <p>Explore Japan's beautiful cities and landmarks.</p>
+                </a>
+            </article>
+        
+            <article class="feature-card">
+                <a href="travel.html">
+                    <img src="images/transport.jpg" alt="Traditional Japanese transportation" loading="lazy">
+                    <h2>Travel</h2>
+                    <p>Find useful tips to prepare for your journey.</p>
+                </a>
+            </article>
+        
+            <article class="feature-card">
+                <a href="food.html">
+                    <img src="images/cuisine.jpg" alt="Traditional Japanese dishes" loading="lazy">
+                    <h2>Food</h2>
+                    <p>Discover traditional Japanese dishes and flavors.</p>
+                </a>
+            </article>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentYear"></span>🪴Eliana Jose Baldo Ugas🪴 Spain
+        </p>
+
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>

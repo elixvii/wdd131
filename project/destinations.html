@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Discover Japan | Destinations</title>
+    <link rel="icon" href="images/logo.png">
+    <meta name="description"
+        content="This is a my final website project for WDD 131. It is a website about Japan, its food, and travel destinations.">
+    <meta name="author" content="Eliana Jose Baldo Ugas">
+    <link rel="stylesheet" href="/styles/project.css">
+    <link rel="stylesheet" href="/styles/project-large.css">
+    <script defer src="/scripts/project.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="logo discover japan" width="100" height="100">
+
+        <h1 class="title">Discover Japan</h1>
+        <button id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="navigation">
+            ☰
+        </button>
+
+        <nav id="navigation">
+            <ul class="navlists">
+                <li><a href="index.html" title="Home">Home</a></li>
+                <li><a href="destinations.html" title="Destinations" aria-current="page">Destinations</a></li>
+                <li><a href="food.html" title="Food">Food</a></li>
+                <li><a href="travel.html" title="Travel">Travel</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <!-- section -->
+        <div class="hero">
+            <img src="images/osaka.jpg" alt="Osaka temple" fetchpriority="high" width="1000" height="600">
+        </div>
+
+        <!-- section -->
+        <section class="destinations">
+            <div class="welcome">
+                <h2>Destinations</h2>
+            </div>
+
+            <article class="destination-card">
+                <img class="destination-image" src="images/shibuya.jpg" alt="shibuya Crossing in Tokyo" loading="lazy">
+
+                <div class="destination-info">
+                    <h2>Tokyo</h2>
+                    <p>Japan's capital may be an obvious stop on a first-timer's itinerary, but its sheer variety of
+                        experiences keeps people
+                        coming back time and again. In chic Daikanyama and Meguro, you can stroll along upscale streets
+                        with innovative
+                        architecture and trendy boutiques. Waseda has intriguing cultural attractions like the Haruki
+                        Murakami Library, Hotel
+                        Chinzanso's traditional gardens and the stark brilliance of Kenzo Tange's concrete cathedral. In
+                        Todoroki you
+                        can wander through a natural river valley, feeling a world away from the bustle of city life.
+                    </p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img class="destination-image" src="images/kyoto.jpg" alt="peaceful garden in Kyoto" loading="lazy">
+
+                <div class="destination-info">
+                    <h2>Kyoto</h2>
+                    <p> Kyoto is considered the cultural capital of Japan and is a major tourist destination. The Agency
+                        for Cultural Affairs of
+                        the national government is headquartered in the city.
+                        The ancient capital of Kyoto is the ideal place to immerse yourself in traditional Japan.
+                        Between the Imperial Palace,
+                        Nijo Castle, several major shrines and temples and an impressive range of other historic
+                        buildings, the city has more
+                        fascinating sights than you could see in a dozen visits.</p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img class="destination-image" src="images/nagoya.jpg" alt="nagoya palace" loading="lazy">
+                <div class="destination-info">
+                    <h2>Nagoya</h2>
+                    <p>is the capital and most populous city of Aichi Prefecture in Japan. It is the largest city in the
+                        Chūbu region, the
+                        fourth-most populous city in Japan and the principal city of the Chūkyō
+                        metropolitan area, which is itself the third-most populous metropolitan area in Japan. Nagoya is
+                        full of hidden appeal,
+                        from cuisine to architecture to heritage, and even some nearby world-class attractions. </p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentYear"></span>🪴Eliana Jose Baldo Ugas🪴 Spain
+        </p>
+
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>
