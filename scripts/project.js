@@ -98,9 +98,9 @@ function setupJapanFact() {
     const factDisplay = document.querySelector("#fact-display");
 
     const japanFacts = [
-        `Japan has thousands of islands.`,
-        `Mount Fuji is Japan's highest mountain.`,
-        `Kyoto was Japan's capital for more than 1,000 years.`,
+        `The number four is extremely unlucky in Japan because it is pronounced the same as the word for "death."`,
+        `Christmas Eve often means KFC for dinner in Japan.`,
+        `Tipping isn't customary.`,
         `Japan is famous for its high-speed Shinkansen trains.`
     ];
 

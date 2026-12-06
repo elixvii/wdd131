@@ -94,27 +94,27 @@
         padding: 1rem;
     }
 
-/* TRAVEL CARDS */
+    /* TRAVEL CARDS */
 
-.travel-layout {
-    grid-template-columns: 2fr 1fr;
-    gap: 3rem;
-    align-items: start;
-    margin-top: 3rem;
-}
+    .travel-layout {
+        grid-template-columns: 2fr 1fr;
+        gap: 3rem;
+        align-items: start;
+        margin-top: 3rem;
+    }
 
-.travel-sidebar {
-    position: sticky;
-    top: 2rem;
-}
+    .travel-sidebar {
+        position: sticky;
+        top: 2rem;
+    }
 
-.travel-article h2 {
-    font-size: 2.2rem;
-}
+    .travel-article h2 {
+        font-size: 2.2rem;
+    }
 
-.related-link img {
-    width: 100px;
-    height: 85px;
-}
+    .related-link img {
+        width: 100px;
+        height: 85px;
+    }
 
 }
